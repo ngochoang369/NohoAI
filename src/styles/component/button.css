@@ -20,11 +20,14 @@
 .btn-clay { background: var(--clay); color: var(--white); }
 .btn-clay:hover { background: var(--clay-hover); transform: translateY(-1px); box-shadow: var(--shadow-card); }
 
-.btn-start { background: var(--Seashell); color: var(--text-eerie); font-size: 15px; }
+.btn-start { background: var(--theme-button-primary-bg); color: var(--line); font-size: 15px; }
 
-.btn-dl { background-color: var(--theme-brand-ink-muted); color: var(--line); border: 0.01px solid var(--border-color); font-size: 15px; }
-.btn-dl:hover { text-decoration: none }
-.btn-dl { transition: color .1s ease-in-out, background-color .2s ease-in-out, border-color .2s ease-in-out, box-shadow .2s ease-in-out }
+.btn-dl {
+  background-color: var(--theme-button-tertiary-bg);
+  color: var(--text-primary);
+  border: 1px solid #D7CCC8;
+  font-size: 15px;
+}
 
 .btn-ghost { color: var(--ink); background: transparent; }
 .btn-ghost:hover { background: rgba(20, 20, 19, 0.06); }
@@ -34,14 +37,14 @@
   color: var(--ink);
   background: transparent;
 }
-.btn-outline:hover { border-color: var(--ink); background: rgba(20, 20, 19, 0.04); transform: translateY(-1px); }
+.btn-outline:hover { border-color: var(--ink); background: rgba(20, 20, 19, 0.04); transform: scale(0.98); }
 
-.btn-cream { background: var(--ivory); color: var(--ink); }
-.btn-cream:hover { background: var(--white); transform: translateY(-1px); box-shadow: var(--shadow-card); }
+.btn-cream { background: var(--theme-button-primary-bg); color: var(--text-secondary); }
+.btn-cream:hover { box-shadow: var(--shadow-card); }
 
 .btn-outline-light {
   border-color: rgba(250, 249, 245, 0.4);
   color: var(--ivory);
   background: transparent;
 }
-.btn-outline-light:hover { border-color: var(--ivory); background: rgba(250, 249, 245, 0.08); transform: translateY(-1px); }
+.btn-outline-light:hover { border-color: var(--ivory); background: rgba(250, 249, 245, 0.08); transform: scale(0.98); }
