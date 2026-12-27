@@ -4,6 +4,7 @@
   --theme-background-tertiary: var(--color-gray-150);
   --theme-background-overlay: var(--color-gray-000);
   --theme-background-section: var(--color-gray-800);
+  --theme-background-section-primary: var(--color-gray-850);
   --theme-background-section-bold: var(--color-gray-900);
   --theme-background-ink: var(--color-gray-950);
   --theme-border-primary: var(--color-gray-400);
