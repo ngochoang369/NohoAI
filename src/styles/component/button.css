@@ -39,7 +39,7 @@
 }
 .btn-outline:hover { border-color: var(--ink); background: rgba(20, 20, 19, 0.04); transform: scale(0.98); }
 
-.btn-cream { background: var(--theme-button-primary-bg); color: var(--text-secondary); }
+.btn-cream { background: var(--theme-button-primary-bg); color: var(--text-light-primary); }
 .btn-cream:hover { box-shadow: var(--shadow-card); }
 
 .btn-outline-light {

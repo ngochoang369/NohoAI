@@ -9,8 +9,8 @@
   align-items: center;
   gap: 10px;
   background: var(--theme-background-section);
-  border: 0.1px solid var(--border-color);
-  color: var(--line);
+  border: 1px solid var(--theme-border-tertiary);
+  color: var(--text-light-primary);
   font-size: 0.72rem;
   width: 90%;
   padding: 6px 8px;
@@ -23,7 +23,7 @@
 .news-dot {
   width: 8px; height: 8px; flex: none;
   border-radius: 50%;
-  background: var(--clay);
+  background: var(--text-info);
   animation: toastPulse 2.4s ease-in-out infinite;
 }
 @keyframes toastPulse {
@@ -33,7 +33,7 @@
 .news-close {
   border: none;
   background: transparent;
-  color: var(--ivory);
+  color: var(--text-secondary);
   font-size: 1.1rem;
   line-height: 1;
   cursor: pointer;
@@ -122,9 +122,9 @@
 
 /* ---------- Pillars ---------- */
 .pillars {
-  background: var(--theme-background-ink);
+  background:var(--theme-background-primary);
   padding: 72px 0 96px;
-  border-bottom: 0.5px solid var(--border-color)
+  border-bottom: 1.2px solid var(--theme-border-tertiary)
 }
 
 .pillars-grid {
@@ -135,7 +135,7 @@
 
 .pillar {
   padding-top: 26px;
-  border-top: 0.5px solid var(--border-color)
+  border-top: 1.2px solid var(--theme-border-tertiary)
 }
 
 .pillar-num {
@@ -143,25 +143,25 @@
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--clay);
+  color: var(--text-accent-700);
   margin-bottom: 16px;
 }
 
 .pillar h3 {
-  color: var(--line);
+  color: var(--text-primary);
   margin-bottom: 10px;
 }
 
 .pillar p,
 .change-item p {
-  color: var(--gray-600);
+  color: var(--text-secondary);
   font-size: 0.97rem;
 }
 
 /* ---------- Put to work ---------- */
 .put-to-work {
-  background: var(--ink);
-  color: var(--ivory);
+  background:var(--theme-background-secondary);
+  color: var(--text-primary);
   padding: 104px 0;
 }
 
@@ -173,7 +173,7 @@
 
 .section-sub {
   margin-top: 14px;
-  color: rgba(250, 249, 245, 0.62);
+  color: var(--text-sub-primary);
   font-size: 1.02rem;
 }
 
@@ -184,8 +184,8 @@
   align-items: center;
   gap: 6px;
   flex-wrap: wrap;
-  background: rgba(250, 249, 245, 0.06);
-  border: 1px solid rgba(250, 249, 245, 0.12);
+  background: var(--theme-background-card);
+  border: 0.2px solid var(--theme-border-primary);
   border-radius: 16px;
   padding: 6px;
   width: fit-content;
@@ -195,8 +195,8 @@
 .dept-tab {
   border: none;
   background: transparent;
-  color: rgba(250, 249, 245, 0.65);
-  font-family: var(--font-sans);
+  color: var(--text-primary);
+  font-family: var(--font-ngochoang);
   font-size: 0.88rem;
   font-weight: 500;
   padding: 9px 18px;
@@ -206,12 +206,11 @@
 }
 
 .dept-tab:hover {
-  color: var(--ivory);
-  background: rgba(250, 249, 245, 0.08);
+  background: var(--theme-foreground-ink);
 }
 
 .dept-tab.active {
-  background: var(--ivory);
+  background: var(--theme-foreground-ink);
   color: var(--ink);
 }
 
@@ -229,14 +228,14 @@
   font-weight: 600;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: rgba(250, 249, 245, 0.45);
+  color: var(--text-secondary);
   margin-bottom: 14px;
 }
 
 .ptw-chat {
-  background: rgba(250, 249, 245, 0.05);
-  border: 1px solid rgba(250, 249, 245, 0.12);
-  border-radius: 20px;
+  background: var(--theme-background-primary);
+  border: 1px solid var(--theme-border-tertiary);
+  border-radius: 18px;
   padding: 28px;
   display: grid;
   gap: 28px;
@@ -267,21 +266,20 @@
 
 .msg.user {
   justify-self: end;
-  background: var(--clay);
+  background: var(--theme-mgs-users);
   color: var(--white);
   border-bottom-right-radius: 5px;
 }
 
 .msg.bot {
-  justify-self: start;
-  background: rgba(250, 249, 245, 0.1);
-  color: rgba(250, 249, 245, 0.94);
-  border-bottom-left-radius: 5px;
+  justify-self: center;
+  background: none;
+  color: var(--text-primary);
 }
 
 .ptw-result {
-  background: rgba(250, 249, 245, 0.05);
-  border: 1px dashed rgba(250, 249, 245, 0.2);
+  background: var(--theme-background-primary);
+  border: 1px dashed var(--theme-border-dashed);
   border-radius: 16px;
   padding: 22px;
   min-height: 170px;
@@ -295,7 +293,7 @@
   align-items: center;
   gap: 12px;
   padding: 12px 14px;
-  background: rgba(250, 249, 245, 0.07);
+  background: var(--theme-background-secondary);
   border-radius: 10px;
   font-size: 0.9rem;
   opacity: 0;
@@ -315,8 +313,8 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--mineral);
-  color: var(--white);
+  background: var(--theme-accent-cyan);
+  color: var(--text-primary);
 }
 
 .result-check svg {
@@ -325,8 +323,8 @@
 }
 
 .ptw-side-card {
-  background: rgba(250, 249, 245, 0.06);
-  border: 1px solid rgba(250, 249, 245, 0.14);
+  background: var(--theme-background-primary);
+  border: 1px solid var(--theme-border-tertiary);
   border-radius: 20px;
   padding: 28px;
 }
@@ -337,7 +335,7 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(250, 249, 245, 0.5);
+  color: var(--text-accent-700);
   margin-bottom: 10px;
 }
 
@@ -348,7 +346,7 @@
 
 .ptw-side-card>p,
 .ptw-side-card p {
-  color: rgba(250, 249, 245, 0.7);
+  color: var(--text-sub-primary);
   font-size: 0.94rem;
 }
 
@@ -365,9 +363,9 @@
   gap: 7px;
   font-size: 0.76rem;
   font-weight: 500;
-  color: rgba(250, 249, 245, 0.85);
-  background: rgba(250, 249, 245, 0.08);
-  border: 1px solid rgba(250, 249, 245, 0.16);
+  color: var(--text-sub-primary);
+  background: var(--theme-background-secondary);
+  border: 1px solid var(--theme-border-tertiary);
   border-radius: 999px;
   padding: 5px 11px;
 }
@@ -409,9 +407,9 @@
   gap: 9px;
   padding: 11px 19px;
   border-radius: 999px;
-  border: 1px solid rgba(250, 249, 245, 0.16);
-  background: rgba(250, 249, 245, 0.05);
-  color: rgba(250, 249, 245, 0.85);
+  border: 1px solid var(--theme-border-tertiary);
+  background: var(--theme-background-primary);
+  color: var(--text-sub-primary);
   font-size: 0.88rem;
   white-space: nowrap;
 }
@@ -425,20 +423,22 @@
 .connectors-note {
   margin-top: 26px;
   text-align: center;
-  color: rgba(250, 249, 245, 0.6);
+  color: var(--text-sub-primary);
   font-size: 0.92rem;
 }
 
 .connectors-note a {
-  color: var(--ivory);
+  font-family: var(--font-ngochoang);
+  color: var(--text-primary);
+  font-weight: bold;
   text-underline-offset: 3px;
 }
 
 /* ---------- Change / feature grid ---------- */
 .change {
   padding: 104px 0;
-  background: var(--theme-background-section);
-  color: var(--line);
+  background: var(--theme-background-primary);
+  color: var(--text-primary);
 }
 
 .change-grid {
@@ -449,7 +449,7 @@
 }
 
 .change-item {
-  border-top: 1px solid var(--gray-300);
+  border-top: 1px solid var(--theme-border-secondary);
   padding-top: 26px;
 }
 
@@ -465,8 +465,8 @@
 .role-playground {
   padding: 0 0 104px;
   padding-top: 72px;
-  background: var(--theme-background-section-bold);
-  color: var(--line);
+  background: var(--theme-background-secondary);
+  color: var(--text-primary);
 }
 
 .role-prompt {
@@ -480,8 +480,8 @@
 }
 
 .role-rotor {
-  color: var(--clay);
-  border-bottom: 3px solid var(--clay-soft);
+  color: var(--text-accent-700);
+  border-bottom: 2px solid var(--theme-border-accent-700);
   transition: opacity 0.25s var(--ease);
 }
 
@@ -504,7 +504,7 @@
 .role-tab {
   border: none;
   background-color: var(--theme-brand-ink-muted);
-  color: var(--line);
+  color: var(--text-light-primary);
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 500;
@@ -535,7 +535,7 @@
 .role-card {
   border-radius: 20px;
   overflow: hidden;
-  border: 0.1px solid var(--border-color);
+  border: 1px solid var(--theme-border-tertiary);
   box-shadow: var(--shadow-card);
 }
 
@@ -576,8 +576,8 @@
 /* ---------- Stories ---------- */
 .stories {
   padding: 104px 0;
-  background: var(--theme-background-section);
-  color: var(--line);
+  background: var(--theme-background-secondary);
+  color: var(--text-primary);
 }
 
 .stories-layout {
@@ -589,7 +589,7 @@
 }
 
 .story-quote {
-  font-family: var(--font-serif);
+  font-family: var(--font-ngochoang);
   font-size: clamp(1.25rem, 2.3vw, 1.6rem);
   line-height: 1.45;
   min-height: 180px;
@@ -605,7 +605,7 @@
 .story-author span {
   display: block;
   font-weight: 400;
-  color: var(--gray-600);
+  color: var(--text-secondary);
   margin-top: 2px;
 }
 
@@ -621,8 +621,8 @@
   height: 44px;
   border-radius: 50%;
   border: 1px solid var(--gray-300);
-  background: var(--white);
-  color: var(--ink);
+  background: var(--theme-background-card);
+  color: var(--text-primary);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -632,7 +632,7 @@
 
 .story-arrow:hover {
   background: var(--ink);
-  color: var(--ivory);
+  color: var(--text-light-primary);
   border-color: var(--ink);
   transform: translateY(-1px);
 }
@@ -649,14 +649,14 @@
   padding: 0;
   border: none;
   border-radius: 999px;
-  background: var(--gray-300);
+  background: var(--theme-border-secondary);
   cursor: pointer;
   transition: width 0.3s var(--ease), background 0.3s var(--ease);
 }
 
 .story-dots button.active {
   width: 24px;
-  background: var(--clay);
+  background: var(--theme-accent-blue);
 }
 
 .story-side {
@@ -676,7 +676,7 @@
 
 .side-card p {
   font-size: 0.88rem;
-  color: var(--line);
+  color: var(--text-sub-primary);
   line-height: 1.5;
 }
 
@@ -684,14 +684,14 @@
   margin-top: 12px;
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--gray-500);
+  color: var(--text-primary);
 }
 
 /* ---------- FAQ ---------- */
 .faq {
   padding: 0 0 104px;
-  background: var(--theme-background-section);
-  color: var(--line);
+  background: var(--theme-background-secondary);
+  color: var(--text-primary);
 }
 
 .faq-inner {
@@ -701,11 +701,11 @@
 
 .faq-list {
   margin-top: 32px;
-  border-top: 1px solid var(--gray-300);
+  border-top: 1px solid var(--theme-border-secondary);
 }
 
 .faq-item {
-  border-bottom: 1px solid var(--gray-300);
+  border-bottom: 1px solid var(--theme-border-secondary);
 }
 
 .faq-q {
@@ -720,14 +720,14 @@
   font-family: var(--font-sans);
   font-size: 1rem;
   font-weight: 500;
-  color: var(--line-2);
+  color: var(--text-sub-primary);
   text-align: left;
   cursor: pointer;
   transition: color 0.2s var(--ease);
 }
 
 .faq-q:hover {
-  color: var(--line);
+  color: var(--text-primary);
 }
 
 .faq-icon {
@@ -735,7 +735,7 @@
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  border: 1px solid var(--gray-300);
+  border: 1px solid var(--theme-border-tertiary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -746,8 +746,8 @@
 
 .faq-item.open .faq-icon {
   transform: rotate(45deg);
-  background: var(--ink);
-  color: var(--ivory);
+  background: var(--theme-background-primary);
+  color: var(--text-primary);
 }
 
 .faq-a {
@@ -758,24 +758,25 @@
 
 .faq-a p {
   padding: 0 40px 24px 4px;
-  color: var(--line-2);
+  color: var(--text-sub-primary);
   font-size: 0.94rem;
 }
 
 /* ---------- Final CTA ---------- */
 .cta-final {
-  background: var(--theme-background-section);
-  color: var(--line);
-  border-top: 0.1px solid var(--border-color);
+  background: var(--theme-background-secondary);
+  color: var(--text-primary);
+  border-top: 1px solid var(--theme-border-secondary);
   padding: 104px 24px;
   text-align: center;
 }
 
-.cta-final h2{color:var(--line);}
+.cta-final h2{font-size: 38px;color:var(--text-primary);}
 
 .cta-final p {
   margin-top: 14px;
-  color: var(--line-2);
+  font-size: 20px;
+  color: var(--text-sub-primary);
 }
 
 /* ---------- Footer ---------- */
@@ -785,8 +786,8 @@
 }
 
 .site-footer {
-  background: var(--theme-background-ink);
-  color: rgba(250, 249, 245, 0.7);
+  background: var(--theme-background-footer);
+  color: var(--text-light-primary);
   padding: 72px 0 36px;
 }
 

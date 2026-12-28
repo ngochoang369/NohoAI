@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="/src/styles/abstracts/variables.css">
   <link rel="icon" href="/src/assets/images/noho_nobg.webp" type="image/webp" />
   <style>
-    body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;font-family:var(--font-ngochoang);background:var(--theme-background-ink);color:var(--line)}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;font-family:var(--font-ngochoang);background:var(--theme-background-footer);color:var(--text-light-primary)}
     @media(prefers-color-scheme:dark){body{background:#0a0a0c;color:#f5f5f7}}
     .title{display:flex;align-items:center;justify-content:center;font-size:50px;font-weight:Bold;margin-bottom:20px;}
     .title img{height:80px;width:80px;}
@@ -45,6 +45,7 @@
       transition: box-shadow var(--dur-med) var(--ease-ios), opacity 240ms ease;
     }
   </style>
+  <script src="/src/js/component/mes-toast.js"></script>
 </head>
 <body>
   <main>
@@ -57,7 +58,7 @@
     
     <div class="fab">
       <div class="fab-menu fab-noho">
-        <a href="/apps/web/agents.html" class="fab-menu__main" id="fabTopBtn">?</a>
+        <a href="#" class="fab-menu__main maint-info" id="mes-Toast">?</a>
       </div>
     </div>
   </main>

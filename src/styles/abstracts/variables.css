@@ -1,34 +1,47 @@
-@import url('/src/styles/abstracts/colors.css');
+@import url('./colors.css');
 @import url('/src/styles/base/typography.css');
 :root {
-  --theme-background-primary: var(--color-gray-050);
-  --theme-background-secondary: var(--color-gray-000);
+  --theme-background-primary: var(--color-gray-000);
+  --theme-background-secondary: var(--color-gray-150);
   --theme-background-overlay: var(--color-gray-100);
   --theme-background-tertiary: var(--color-gray-150);
-  --theme-background-section: var(--color-gray-800);
+  --theme-background-ink: var(--color-brown-50);
+  --theme-background-section: var(--color-gray-850);
   --theme-background-section-primary: var(--color-gray-850);
+  --theme-background-card: var(--color-gray-050);
   --theme-background-section-bold: var(--color-gray-900);
-  --theme-background-ink: var(--color-gray-950);
+  --theme-background-footer: var(--color-gray-900);
+  --theme-accent-cyan: var(--color-cyan-400);
+  --theme-accent-blue: var(--color-blue-700);
+  --theme-mgs-users: var(--theme-accent-cyan);
   
   --theme-button-primary-bg: var(--color-gray-900);
   --theme-button-tertiary-bg: var(--color-green-50);
   
-  --text-tertiary: var(--color-gray-700);
   --text-primary: var(--color-gray-900);
-  --text-secondary: var(--color-brown-50);
+  --text-sub-primary: var(--color-gray-700);
+  --text-secondary: var(--color-gray-700);
+  --text-light-primary: var(--color-brown-50);
+  --text-accent-700: var(--theme-accent-blue);
+  --text-info: var(--text-blue-700);
   
   --theme-border-primary: var(--color-gray-blue-900);
-  --theme-border-tertiary: var(--color-gray-1000);
+  --theme-border-secondary: var(--color-gray-300);
+  --theme-border-tertiary: var(--color-green-50);
+  --theme-border-dashed: var(--theme-mgs-users);
+  --theme-border-accent-700: var(--text-accent-700);
+  
+  
 }
 
 
 :root {
   --theme-border-primary: var(--color-gray-400);
-  --theme-border-secondary: var(--color-gray-300);
   --theme-border-tertiary: var(--color-gray-200);
   --theme-foreground-primary: var(--color-gray-950);
   --theme-foreground-secondary: var(--color-gray-750);
   --theme-foreground-tertiary: var(--color-gray-600);
+  --theme-foreground-ink: var(--color-gray-200);
   --theme-accent-clay-primary: var(--color-clay);
   --theme-accent-clay-interactive: var(--color-clay-hover);
   --theme-accent-pictogram: var(--color-gray-250);

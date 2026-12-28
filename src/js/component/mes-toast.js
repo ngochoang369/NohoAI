@@ -6,11 +6,11 @@
   'use strict';
 
   // ===== SỬA NỘI DUNG Ở ĐÂY =====
-  var APP = { title: 'Ứng dụng của tôi', text: 'Phiên bản 1.0.0 — thông tin ứng dụng.' };
+  var APP = { title: 'Infomation', text: 'Version 1.0.0' };
   var MESSAGES = {
     'send-promptForm': { title: 'Notification', text: 'This feature is currently only in the testing phase.' },
     'mes-download': { title: 'Notification', text: 'Noho AI not yet publicly released and is still under development, with an expected release date soon.' },
-    'thong-bao-upd': { title: 'Cập nhật', text: 'Có nội dung cập nhật mới.' }
+    'maint-info': { title: 'Notification', text: 'The Noho App is temporarily undergoing maintenance to fix bugs. We apologize for the inconvenience.🥹' }
   };
   var DURATION = 5000;      // ms tự ẩn
   var SHOW_PILL = true;     // toast nhỏ phía dưới như trong video
