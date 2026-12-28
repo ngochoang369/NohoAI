@@ -87,11 +87,11 @@
   <link rel="stylesheet" href="/src/styles/component/modals.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ngochoang369/Files@1.0.1/Form-chat-agents.css" />
   
-  <!-- <script>
+  <script>
     setTimeout(() => {
       window.location.replace("/apps/maint.html");
     }, 50);
-  </script> -->
+  </script>
 </head>
 
 <body>
@@ -293,25 +293,12 @@
       <div class="container cta-inner">
         <h2 class="reveal">Don’t know where to start? Ask Noho.</h2>
         <p class="reveal">Noho works with you to tackle your most complex challenges.</p>
-        <form class="composer-card" id="promptForm">
-          <div class="prompt-row">
-            <label for="promptInput" class="sr-only">Nhập ý tưởng</label>
-            <textarea id="promptInput" class="prompt-input" placeholder="Ask Noho anything..." rows="3"></textarea>
-          </div>
-          <div class="composer-footer">
-            <div class="tool-actions">
-              <button class="icon-btn" type="button" data-tool="attach" aria-pressed="false" aria-label="Đính kèm tệp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                  <path d="M21.44 11.05l-8.49 8.49a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" stroke-linecap="round" stroke-linejoin="round" />
-                </svg></button>
-              <button class="icon-btn" type="button" data-tool="web" aria-pressed="false" aria-label="Tìm kiếm web"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-                </svg></button>
-            </div>
-            <button class="send-btn send-promptForm" id="mes-Toast" type="button" aria-label="Gửi"><svg xmlns="http://www.w3.org/2000/svg" class="icon" style="width: 1em;height: 1em;vertical-align: middle;overflow: hidden;" fill="currentColor" version="1.1" viewBox="0 0 1024 1024">
-                <path d="M868 545.5L536.1 163a31.96 31.96 0 0 0-48.3 0L156 545.5a7.97 7.97 0 0 0 6 13.2h81c4.6 0 9-2 12.1-5.5L474 300.9V864c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V300.9l218.9 252.3c3 3.5 7.4 5.5 12.1 5.5h81c6.8 0 10.5-8 6-13.2z" />
-              </svg></button>
-          </div>
+        <form class="card-light">
+          <textarea placeholder="Where should we begin?" rows="1"></textarea>
+          <button type="button" class="btn-full mes-download" id="mes-Toast">
+            <span>Ask Noho</span>
+            <span aria-hidden="true">↑</span>
+          </button>
         </form>
       </div>
     </section>
@@ -327,6 +314,12 @@
             <a class="btn btn-outline-light" href="#download">Download for Android</a>
           </div>
         </div>
+        <form class="input-dark-wrap">
+          <input type="text" id="inputDark" placeholder="Is there anything you'd like to tell me?" />
+          <button type="button" class="btn-icon mes-download" id="mes-Toast" aria-label="send">
+            <span style="font-size: 20px; line-height: 1;" aria-hidden="true">↑</span>
+          </button>
+        </form>
         <nav class="footer-nav" id="footerNav" aria-label="Footer"></nav>
       </div>
       <div class="footer-bottom">

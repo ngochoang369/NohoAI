@@ -1,4 +1,12 @@
 :root {
+  --color-noho-1000: linear-gradient(90deg,#862CFC,#120286,#1ACFFB);
+  --color-noho-900: linear-gradient(90deg,rgba(134,44,252,0.8),rgba(18,2,134,0.8),rgba(26,207,251,0.8));
+  --color-noho-800: linear-gradient(90deg,rgba(134,44,252,0.75),rgba(18,2,134,0.75),rgba(26,207,251,0.75));
+  --color-noho-700: linear-gradient(90deg,rgba(134,44,252,0.7),rgba(18,2,134,0.7),rgba(26,207,251,0.7));
+  --color-noho-600: linear-gradient(90deg,rgba(134,44,252,0.6),rgba(18,2,134,0.6),rgba(26,207,251,0.6));
+  --color-noho-500: linear-gradient(90deg,rgba(134,44,252,0.5),rgba(18,2,134,0.5),rgba(26,207,251,0.5));
+  --color-noho-400: linear-gradient(90deg,#1ACFFB,#120286,#862CFC);
+  --color-noho-300: linear-gradient(90deg,rgba(26,207,251,0.8),rgba(18,2,134,0.8),rgba(134,44,252,0.8));
   --color-gray-000: #FAF9F5;
   --color-gray-050: #faf9f5;
   --color-gray-100: #f5f4ed;
@@ -35,8 +43,8 @@
   --color-focus: var(--color-clay-dark);
   --color-error: #bf4d43;
   --color-switch-on: #2c84db;
-  --color-cyan-400: #26C6DA;
-  --color-blue-700: #2962FF;
+  --color-accent-cyan-400: #26C6DA;
+  --color-accent-blue-700: #2962FF;
   --sp-2: .125rem;
   --sp-4: .25rem;
   --sp-6: .375rem;
