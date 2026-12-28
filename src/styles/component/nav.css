@@ -1,11 +1,5 @@
-/* ---------- Màu nền sáng cho header và menu ---------- */
-.site-header, .mobile-menu {
-  color: var(--text-primary);
-  font-family: var(--font-ngochoang);
-}
-
-/* ---------- Mobile nav ---------- */
-.mobile-menu { display: none; }
+.mobile-menu{display:none;}
+.site-header,.mobile-menu{color:var(--text-primary);font-family:var(--font-ngochoang);}
 
 .site-header, .site-header.scrolled {
   position: sticky;
@@ -59,7 +53,7 @@
   }
   
   .site-header .logo { color: #141413; }
-  .main-nav, .header-actions .btn { display: none; }
+  .main-nav, .header-actions .btn { display:none; }
   html.menu-open .site-header { background: var(--theme-background-secondary); border-color: transparent; }
   .site-header .logo, .nav-toggle { transition: color 0.3s var(--ease); }
   html.menu-open .site-header .logo,
