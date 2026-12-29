@@ -1,7 +1,5 @@
 const $ = (sel) => document.querySelector(sel);
 
-/* ============ Data ============ */
-
 const heroChips = [
   { label: "Campaign readout", color: "#d97757", icon: "chart" },
   { label: "Call prep", color: "#629987", icon: "phone" },
@@ -243,10 +241,8 @@ const footerCols = [
     title: "Products",
     links: [
       "Noho",
-      "Noho Code",
-      "Downloads",
+      "Download",
       "Noho Security",
-      "Code Preview",
       "Pricing",
       "Login",
     ],
@@ -277,12 +273,8 @@ const footerCols = [
       "Spark"],
   },
   {
-    title: "Enterprise",
-    links: ["Overview"],
-  },
-  {
     title: "Resources",
-    links: ["Docs", "API platform", "Pricing", "Release notes"],
+    links: ["Docs", "API platform", "Pricing"],
   },
   {
     title: "Company",
@@ -294,20 +286,14 @@ const footerCols = [
   },
 ];
 
-/* ============ Header ============ */
-
 const header = $("#siteHeader");
 const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
 onScroll();
 window.addEventListener("scroll", onScroll, { passive: true });
 
-/* ============ News toast ============ */
-
 const toast = $("#newsToast");
 $("#newsClose").addEventListener("click", () => toast.classList.add("hidden"));
 setTimeout(() => toast.classList.add("hidden"), 12000);
-
-/* ============ Hero orbit ============ */
 
 const ring = $("#heroRing");
 const stage = $("#heroStage");
@@ -376,8 +362,6 @@ function layoutOrbitStatic() {
   });
 }
 
-/* ============ Reveal on scroll ============ */
-
 const revealObserver = new IntersectionObserver(
   (entries) => {
     entries
@@ -391,8 +375,6 @@ const revealObserver = new IntersectionObserver(
   { rootMargin: "0px 0px -10% 0px" }
 );
 document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
-
-/* ============ Put to work: department tabs ============ */
 
 const deptTabs = $("#deptTabs");
 const ptwMessages = $("#ptwMessages");
@@ -424,23 +406,18 @@ function renderDept(i) {
   ptwTime.textContent = dept.time;
   ptwTitle.textContent = dept.title;
   ptwDesc.textContent = dept.desc;
-
   ptwMessages.innerHTML = dept.messages
-    .map((m) => `<p class="msg ${m.who}">${m.text}</p>`)
-    .join("");
-
+  .map((m) => `<p class="msg ${m.who}">${m.text}</p>`)
+  .join("");
   ptwResult.innerHTML = dept.result
-    .map((r) => `<div class="result-row"><span class="result-check"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${r}</div>`)
-    .join("");
-
+  .map((r) => `<div class="result-row"><span class="result-check"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${r}</div>`)
+  .join("");
   ptwTools.innerHTML = dept.tools
-    .map((t) => `<span class="tool-pill"><span class="tool-dot" style="background:${t.dot}"></span>${t.name}</span>`)
-    .join("");
-
+  .map((t) => `<span class="tool-pill"><span class="tool-dot" style="background:${t.dot}"></span>${t.name}</span>`)
+  .join("");
   const msgs = ptwMessages.querySelectorAll(".msg");
   const rows = ptwResult.querySelectorAll(".result-row");
   const stagger = 550;
-
   msgs.forEach((m, mi) => msgTimers.push(setTimeout(() => m.classList.add("show"), 200 + mi * stagger)));
   rows.forEach((r, ri) => msgTimers.push(setTimeout(() => r.classList.add("show"), 200 + (msgs.length + ri) * stagger)));
 }
@@ -457,20 +434,15 @@ function selectDept(i) {
   ptwResult.querySelectorAll(".result-row").forEach((r) => r.classList.remove("show"));
   setTimeout(() => renderDept(i), 220);
 }
-
 renderDept(0);
-
-/* ============ Connector marquee ============ */
 
 const connectorNames = ["Gmail", "Google Calendar", "Google Drive", "Microsoft Excel", "Microsoft PowerPoint", "Microsoft Word", "Slack", "Salesforce", "Amplitude", "Google BigQuery", "Google Sheets", "Gong", "Everlaw", "CourtListener", "Chrome", "Noho"];
 const connectorColors = ["#d97757", "#6a9bcc", "#5e8a5e", "#5e8a5e", "#c6613f", "#6a9bcc", "#827dbd", "#6a9bcc", "#629987", "#6a9bcc", "#5e8a5e", "#827dbd", "#d97757", "#629987", "#c6613f", "#d97757"];
 const connectorTrack = $("#connectorTrack");
 const chipHtml = connectorNames
-  .map((name, i) => `<span class="connector-chip"><span class="tool-dot" style="background:${connectorColors[i]}"></span>${name}</span>`)
-  .join("");
+.map((name, i) => `<span class="connector-chip"><span class="tool-dot" style="background:${connectorColors[i]}"></span>${name}</span>`)
+.join("");
 connectorTrack.innerHTML = chipHtml + chipHtml;
-
-/* ============ Feature grid ============ */
 
 const featureGrid = $("#featureGrid");
 features.forEach((f) => {
@@ -480,8 +452,6 @@ features.forEach((f) => {
   featureGrid.appendChild(el);
   revealObserver.observe(el);
 });
-
-/* ============ Role playground ============ */
 
 const roleRotor = $("#roleRotor");
 const roleTask = $("#roleTask");
@@ -501,13 +471,12 @@ roles.forEach((r, i) => {
 
 function renderRoleCards(r) {
   roleCards.innerHTML = r.cards
-    .map((c, ci) => {
-      const last = ci === r.cards.length - 1;
-      return last
-        ? `<div class="role-card"><img src="${r.img}" alt="${r.alt}" loading="lazy" /><div class="role-card-body"><h4>${c.tag}</h4><span class="role-card-tag" style="background:${c.color};color:${c.fg}">View use case</span></div></div>`
-        : `<div class="role-card"><div class="role-card-body" style="padding:26px 22px"><h4 style="font-size:1.25rem">${c.tag}</h4><span class="role-card-tag" style="background:${c.color};color:${c.fg}">Use case</span></div></div>`;
-    })
-    .join("");
+  .map((c, ci) => {
+    const last = ci === r.cards.length - 1;
+    return last
+    ? `<div class="role-card"><img src="${r.img}" alt="${r.alt}" loading="lazy" /><div class="role-card-body"><h4>${c.tag}</h4><span class="role-card-tag" style="background:${c.color};color:${c.fg}">View use case</span></div></div>`
+    : `<div class="role-card"><div class="role-card-body" style="padding:26px 22px"><h4 style="font-size:1.25rem">${c.tag}</h4><span class="role-card-tag" style="background:${c.color};color:${c.fg}">Use case</span></div></div>`;
+  }).join("");
 }
 
 function selectRole(i) {
@@ -517,22 +486,17 @@ function selectRole(i) {
     tab.classList.toggle("active", ti === i);
     tab.setAttribute("aria-selected", String(ti === i));
   });
-
   roleRotor.classList.add("swapping");
   setTimeout(() => {
     roleRotor.textContent = r.name;
     roleTask.textContent = r.task;
     roleRotor.classList.remove("swapping");
   }, 250);
-
   renderRoleCards(r);
 }
 
 renderRoleCards(roles[0]);
-
 roleRotor.addEventListener("click", () => selectRole((activeRole + 1) % roles.length));
-
-/* ============ Stories carousel ============ */
 
 const storyQuote = $("#storyQuote");
 const storyAuthor = $("#storyAuthor");
@@ -619,7 +583,6 @@ faqList.addEventListener("click", (e) => {
   }
 });
 
-/* ============ Footer ============ */
 const linkMap = {
   // "About us": "/about.html",
   // "Docs": "/docs.html",

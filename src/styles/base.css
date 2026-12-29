@@ -10,7 +10,7 @@
   gap: 10px;
   background: var(--theme-background-section);
   border: 1px solid var(--theme-border-tertiary);
-  color: var(--text-light-primary);
+  color: var(--text-white-primary);
   font-size: 0.72rem;
   width: 90%;
   padding: 6px 8px;
@@ -573,7 +573,7 @@
 .role-tab {
   border: none;
   background-color: var(--theme-brand-ink-muted);
-  color: var(--text-light-primary);
+  color: var(--text-white-primary);
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 500;
@@ -701,7 +701,7 @@
 
 .story-arrow:hover {
   background: var(--ink);
-  color: var(--text-light-primary);
+  color: var(--text-white-primary);
   border-color: var(--ink);
   transform: translateY(-1px);
 }
@@ -862,7 +862,7 @@
 
 .site-footer {
   background: var(--theme-background-footer);
-  color: var(--text-light-primary);
+  color: var(--text-white-primary);
   padding: 72px 0 36px;
 }
 
@@ -885,8 +885,8 @@
   flex-wrap: wrap;
 }
 
-.logo-light {
-  color: var(--ivory);
+.logo-white {
+  color: var(--text-white-primary);
 }
 
 .footer-nav {

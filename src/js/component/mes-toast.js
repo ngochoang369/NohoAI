@@ -4,16 +4,14 @@
 */
 (function () {
   'use strict';
-
-  // ===== SỬA NỘI DUNG Ở ĐÂY =====
   var APP = { title: 'Infomation', text: 'Version 1.0.0' };
   var MESSAGES = {
     'send-promptForm': { title: 'Notification', text: 'This feature is currently only in the testing phase.' },
     'mes-download': { title: 'Notification', text: 'Noho AI not yet publicly released and is still under development, with an expected release date soon.' },
     'maint-info': { title: 'Notification', text: 'The Noho App is temporarily undergoing maintenance to fix bugs. We apologize for the inconvenience.🥹' }
   };
-  var DURATION = 5000;      // ms tự ẩn
-  var SHOW_PILL = true;     // toast nhỏ phía dưới như trong video
+  var DURATION = 5000;
+  var SHOW_PILL = true;
   var PILL_TEXT = 'New announcement';
 
   var BELL = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6v-5a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1Z"/></svg>';
@@ -85,12 +83,9 @@
       open = !open;
       line.style.whiteSpace = open ? 'pre-line' : 'nowrap';
       more.style.transform = open ? 'rotate(180deg)' : '';
-      // Đang mở rộng: không tự ẩn. Thu gọn lại: đếm giờ lại từ đầu
       if (open) clearTimeout(card.timer);
       else startTimer();
     });
-
-    // Vuốt lên để tắt
     var startY = null;
     card.addEventListener('pointerdown', function (e) { startY = e.clientY; });
     card.addEventListener('pointerup', function (e) {
@@ -100,7 +95,6 @@
     card.addEventListener('pointercancel', function () { startY = null; });
 
     current = card;
-    // Cái mới rơi đè lên cái cũ, giống video
     animate(card, [{ transform: 'translateY(-130%)', opacity: 0 }, { transform: 'translateY(0)', opacity: 1 }], 350,
       function () { if (old) { clearTimeout(old.timer); old.remove(); } });
     if (!card.animate && old) old.remove();
@@ -111,13 +105,11 @@
   document.addEventListener('click', function (e) {
     var target = e.target.closest && e.target.closest('[id="mes-Toast"]');
     if (!target) return;
-    // Lấy class đầu tiên có trong MESSAGES, không có thì hiện thông tin ứng dụng
     var key = Array.prototype.filter.call(target.classList, function (c) {
       return Object.prototype.hasOwnProperty.call(MESSAGES, c);
     })[0];
     var msg = key ? MESSAGES[key] : APP;
     notify(msg.title, msg.text);
   }, true);
-
-  window.mesToast = notify; // gọi tay: mesToast('Tiêu đề', 'Nội dung')
+  window.mesToast = notify;
 })();

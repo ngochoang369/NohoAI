@@ -71,11 +71,19 @@
 
 .btn-cream {
   background: var(--theme-button-primary-bg);
-  color: var(--text-light-primary);
+  color: var(--text-white-primary);
 }
-
 .btn-cream:hover {
   box-shadow: var(--shadow-card);
+}
+
+.btn-cream-white {
+  background: var(--theme-button-white-primary-bg);
+  color: var(--text-primary);
+}
+
+.btn-cream-white:hover {
+  transform: scale(0.98);
 }
 
 .btn-outline-light {
@@ -90,9 +98,9 @@
   transform: scale(0.98);
 }
 
-.btn-full{width:100%;border:none;border-radius:14px;background:var(--theme-background-noho-secondary);color:var(--text-light-primary);font-family:inherit;font-size:19px;font-weight:500;padding:10px;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;transition:background 0.15s ease,transform 0.05s ease;}
+.btn-full{width:100%;border:none;border-radius:14px;background:var(--theme-background-noho-secondary);color:var(--text-white-primary);font-family:inherit;font-size:19px;font-weight:500;padding:10px;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;transition:background 0.15s ease,transform 0.05s ease;}
 .btn-full:active{transform:scale(0.995)}
-.btn-icon{width:28px;height:28px;flex-shrink:0;border:none;border-radius:8px;background:var(--theme-button-accent-cyan);color:var(--text-light-primary);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background 0.15s ease,transform 0.05s ease;}
+.btn-icon{width:28px;height:28px;flex-shrink:0;border:none;border-radius:8px;background:var(--theme-button-accent-cyan);color:var(--text-white-primary);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background 0.15s ease,transform 0.05s ease;}
 .btn-icon:active{transform:scale(0.96)}
 
 .lang-picker {
