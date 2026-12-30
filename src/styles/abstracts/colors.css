@@ -7,6 +7,9 @@
   --color-noho-500: linear-gradient(90deg,rgba(134,44,252,0.5),rgba(18,2,134,0.5),rgba(26,207,251,0.5));
   --color-noho-400: linear-gradient(90deg,#1ACFFB,#120286,#862CFC);
   --color-noho-300: linear-gradient(90deg,rgba(26,207,251,0.8),rgba(18,2,134,0.8),rgba(134,44,252,0.8));
+  --color-white-000:#ffffff;
+  --color-sky-300:#6A9BCC;
+  --color-dark-1000:#000000;
   --color-gray-000: #FAF9F5;
   --color-gray-050: #faf9f5;
   --color-gray-100: #f5f4ed;
@@ -31,16 +34,12 @@
   --color-gray-blue-900: #E8E6DC;
   --color-brown-50: #F1EEE6;
   --color-green-50: #E8E6DC;
-  --color-clay: #d97757;
-  --color-clay-hover: #c6613f;
-  --color-clay-dark: #c46849;
   --color-cactus: #bcd1ca;
   --color-sky: #6a9bcc;
   --color-heather: #cbcadb;
   --color-plum: #827dbd;
   --color-mineral: #629987;
   --color-peach: #ebc9b7;
-  --color-focus: var(--color-clay-dark);
   --color-error: #bf4d43;
   --color-switch-on: #2c84db;
   --color-accent-cyan-400: #26C6DA;
