@@ -1,6 +1,6 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 html{-webkit-text-size-adjust:100%;tab-size:4;font-family:var(--font-ngochoang),Apple Color Emoji,Segoe UI Emoji;scroll-behavior:smooth;}
-body{background:var(--theme-background-primary);color:var(--text-primary);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+body{background:var(--theme-background-primary);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
 h1,h2,h3{font-family:var(--font-ngochoang);font-weight:500;line-height:1.15;letter-spacing:-0.01em;}
 h1{font-size:clamp(3rem,8vw,5.5rem);}
 h2{font-size:clamp(2rem,4.2vw,2.9rem);}
