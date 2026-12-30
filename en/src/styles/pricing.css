@@ -67,7 +67,7 @@ button {
 main {
   max-width: 440px;
   margin: auto;
-  padding: 16px 16px 48px
+  padding: 16px 16px 20px
 }
 
 :focus-visible {
@@ -221,4 +221,11 @@ input[type=checkbox] {
 
 input:disabled {
   opacity: .5
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 28px;
 }

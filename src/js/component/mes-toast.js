@@ -1,6 +1,6 @@
 /*
-<button id="mes-Toast" class="btn-form-chat">  → nội dung "btn-form-chat"
-<button id="mes-Toast">                        → thông tin ứng dụng
+   <button id="mes-Toast" class="btn-form-chat">
+   <button id="mes-Toast">
 */
 (function () {
   'use strict';
@@ -55,6 +55,27 @@
     }, 2000);
   }
 
+  var audioCtx;
+  function playSound() {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    audioCtx = audioCtx || new AC();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    [880, 1318.5].forEach(function (freq, i) {
+      var t = audioCtx.currentTime + i * 0.12;
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(0.25, t + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.35);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(t);
+      osc.stop(t + 0.36);
+    });
+  }
+
   function notify(title, text) {
     var old = current;
     var card = el('div', 'position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:0;right:0;margin:0 auto;width:calc(100% - 20px);max-width:420px;display:flex;align-items:center;gap:12px;padding:14px;border-radius:24px;background:var(--theme-background-section);color:var(--line);border:0.1px solid var(--border-color);box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:2147483647;touch-action:none;user-select:none;text-align:left;', document.body);
@@ -72,7 +93,7 @@
 
     var more = el('button', 'flex:none;width:28px;height:28px;border:0;padding:0;border-radius:50%;background:#3a3a3a;color:#eee;display:flex;align-items:center;justify-content:center;cursor:pointer;', card);
     more.type = 'button';
-    more.setAttribute('aria-label', 'Mở rộng thông báo');
+    more.setAttribute('aria-label', 'Expand notification');
     more.innerHTML = CHEVRON;
 
     function startTimer() { clearTimeout(card.timer); card.timer = setTimeout(function () { close(card); }, DURATION); }
@@ -101,7 +122,6 @@
     startTimer();
     if (SHOW_PILL) showPill();
   }
-
   document.addEventListener('click', function (e) {
     var target = e.target.closest && e.target.closest('[id="mes-Toast"]');
     if (!target) return;
@@ -109,7 +129,9 @@
       return Object.prototype.hasOwnProperty.call(MESSAGES, c);
     })[0];
     var msg = key ? MESSAGES[key] : APP;
+    playSound();
     notify(msg.title, msg.text);
   }, true);
+
   window.mesToast = notify;
 })();
