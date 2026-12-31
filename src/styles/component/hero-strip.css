@@ -1,0 +1,28 @@
+/* Dải ảnh chạy ngang dưới .hero-cta */
+.hero-strip {
+  position: relative;
+  z-index: 3;
+  width: 100vw;
+  margin: 40px 0 0 calc(50% - 50vw);
+  padding: 32px 0;
+  overflow: hidden;
+  background: #faf6f5;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.strip-track { display: flex; width: max-content; animation: strip-move 44s linear infinite; }
+.strip-set { display: flex; flex: none; }
+.strip-set > * {
+  flex: none;
+  width: 104px;
+  height: 104px;
+  margin-right: 20px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.strip-art {
+  background: url("/src/assets/images/noho_nobg.webp") center / cover;
+}
+@keyframes strip-move { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .strip-track { animation: none; } }
+@media (min-width: 961px) {.hero-strip { display: none; }}
