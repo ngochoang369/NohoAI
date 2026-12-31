@@ -21,7 +21,7 @@
   object-fit: cover;
 }
 .strip-art {
-  background: #e6e3d8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 104 104' fill='none' stroke='%23fff' stroke-opacity='.6' stroke-width='1.5'%3E%3Cpath d='M-5 70C20 10 60 10 45 45S5 60 40 25s75-5 45 30-50 30-25 50 50-5 55-20'/%3E%3C/svg%3E") center / cover;
+  background: url("/src/assets/images/noho_nobg.webp") center / cover;
 }
 @keyframes strip-move { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .strip-track { animation: none; } }

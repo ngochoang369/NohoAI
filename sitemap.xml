@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://regish.online/</loc></url>
-  <url><loc>https://regish.online/404</loc></url>
+  <url><loc>https://regish.online/en/agents</loc></url>
   <url><loc>https://regish.online/en/maint</loc></url>
-  <url><loc>https://regish.online/apps/profile/ngochoang</loc></url>
+  <url><loc>https://regish.online/en/ngochoang</loc></url>
+  <url><loc>https://regish.online/en/pricing</loc></url>
+  <url><loc>https://regish.online/404</loc></url>
 </urlset>

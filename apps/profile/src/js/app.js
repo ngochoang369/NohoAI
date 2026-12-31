@@ -7,7 +7,7 @@ const profile = {
     title: "YÊU BẰNG MẮT - ĐÌNH DŨNG | OFFICIAL MUSIC VIDEO",
     artist: "@dinhdungofficial",
     cover: "/src/assets/images/yeubangmat.jpg",
-    audioSrc: "/apps/profile/src/assets/audio/audio.mp3"
+    audioSrc: "https://cdn.jsdelivr.net/gh/ngochoang369/Files@refs/heads/main/audio.mp3"
   }
 };
 
