@@ -1,0 +1,10 @@
+{
+  "name": "nohoai",
+  "version": "1.0.0",
+  "description": "Noho - Assistant for Work",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "license": "UNLICENSED"
+}

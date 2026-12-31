@@ -1,0 +1,7 @@
+/* kinh mo */
+.glass-surface {
+  background: var(--bg-glass);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: var(--shadow-sm);
+}
