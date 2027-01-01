@@ -107,11 +107,11 @@
   styleTag.textContent = styles;
   document.head.appendChild(styleTag);
 
-  var APP = { title: 'Thông báo', text: 'Version 1.0.0' };
+  var APP = { title: 'Thông báo', text: 'Phiên bản 1.0.0' };
   var MESSAGES = {
-    'send-promptForm': { title: 'Thông báo', text: 'This feature is currently only in the testing phase.' },
-    'mes-download': { title: 'Thông báo', text: 'Noho AI not yet publicly released and is still under development, with an expected release date soon.' },
-    'maint-info': { title: 'Thông báo', text: 'The Noho App is temporarily undergoing maintenance to fix bugs. We apologize for the inconvenience.🥹' }
+    'send-promptForm': { title: 'Thông báo', text: 'Tính năng này hiện đang trong giai đoạn thử nghiệm.' },
+    'mes-download': { title: 'Thông báo', text: 'Noho AI chưa được phát hành công khai và vẫn đang trong quá trình phát triển, dự kiến sẽ ra mắt trong thời gian tới.' },
+    'maint-info': { title: 'Thông báo', text: 'Ứng dụng Noho đang tạm thời bảo trì để sửa lỗi. Chúng tôi thành thật xin lỗi vì sự bất tiện này.🥹' }
   };
   var DURATION = 5000;
   var SHOW_PILL = true;
