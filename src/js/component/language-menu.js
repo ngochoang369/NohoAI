@@ -1,5 +1,5 @@
 (() => {
-  const PAGES = { en: ["English", "/"], vi: ["Tiếng Việt", "/vi/"] };
+  const PAGES = {vi: ["Tiếng Việt", "/"], en: ["English", "/en/"]};
   const btn = document.querySelector(".btn-language, .language");
   if (!btn) return;
 
