@@ -1,14 +1,14 @@
 const $ = (sel) => document.querySelector(sel);
 
 const heroChips = [
-  { label: "Campaign readout", color: "#d97757", icon: "chart" },
-  { label: "Call prep", color: "#629987", icon: "phone" },
-  { label: "QBR deck", color: "#827dbd", icon: "deck" },
-  { label: "Month-end close", color: "#6a9bcc", icon: "calc" },
-  { label: "Contract redline", color: "#c6613f", icon: "doc" },
-  { label: "Metrics dashboard", color: "#5e8a5e", icon: "gauge" },
-  { label: "Survey readout", color: "#827dbd", icon: "poll" },
-  { label: "Budget reforecast", color: "#d97757", icon: "calc" },
+  { label: "Báo cáo chiến dịch", color: "#d97757", icon: "chart" },
+  { label: "Chuẩn bị cuộc gọi", color: "#629987", icon: "phone" },
+  { label: "Tài liệu QBR", color: "#827dbd", icon: "deck" },
+  { label: "Đóng sổ cuối tháng", color: "#6a9bcc", icon: "calc" },
+  { label: "Soát xét hợp đồng", color: "#c6613f", icon: "doc" },
+  { label: "Bảng điều khiển chỉ số", color: "#5e8a5e", icon: "gauge" },
+  { label: "Báo cáo khảo sát", color: "#827dbd", icon: "poll" },
+  { label: "Dự báo lại ngân sách", color: "#d97757", icon: "calc" },
 ];
 
 const icons = {
@@ -30,15 +30,15 @@ const states = [
 const departments = [
   {
     id: "everyone",
-    label: "Everyone",
-    time: "8:00 AM",
-    title: "Keep up with meetings all day",
-    desc: "Noho reads each transcript, pulls action items and owners into one list, posts it for the team in Slack, and follows up on opens before the next meeting.",
+    label: "Mọi người",
+    time: "8:00 Sáng",
+    title: "Theo sát các cuộc họp cả ngày",
+    desc: "Noho đọc từng bản ghi âm, tổng hợp các công việc cần làm và người phụ trách thành một danh sách, đăng lên cho nhóm trên Slack và theo dõi các mục chưa hoàn thành trước cuộc họp tiếp theo.",
     messages: [
-      { who: "user", text: "After each of my meetings this week, read the transcript and pull out action items and owners. Post a running list to my team channel and remind owners two days before the next meeting if their item’s still open." },
-      { who: "bot", text: "On it — I’ll watch your calendar, read each transcript as it lands, and keep one running list. Owners get a nudge two days out if their item is still open." },
+      { who: "user", text: "Sau mỗi cuộc họp của tôi tuần này, hãy đọc bản ghi và trích xuất các công việc cần làm cùng người phụ trách. Đăng danh sách liên tục lên kênh nhóm của tôi và nhắc nhở người phụ trách hai ngày trước cuộc họp tiếp theo nếu mục của họ chưa xong." },
+      { who: "bot", text: "Đã rõ — tôi sẽ theo dõi lịch của bạn, đọc từng bản ghi khi có và duy trì một danh sách chung. Người phụ trách sẽ nhận được nhắc nhở trước 2 ngày nếu mục của họ vẫn mở." },
     ],
-    result: ["14 transcripts read · action items extracted", "Running list posted to #team-updates", "3 reminders queued for Thursday"],
+    result: ["Đã đọc 14 bản ghi · đã trích xuất công việc", "Đã đăng danh sách lên #team-updates", "Đã lên lịch 3 lời nhắc cho Thứ Năm"],
     tools: [
       { name: "Google Calendar", dot: "#6a9bcc" },
       { name: "Slack", dot: "#827dbd" },
@@ -47,14 +47,14 @@ const departments = [
   {
     id: "marketing",
     label: "Marketing",
-    time: "12:00 PM",
-    title: "Organize customer feedback into a digest",
-    desc: "Noho pulls feedback from Slack, Gmail, and support tools, clusters it by theme, ties it to the roadmap, and delivers a weekly digest everyone can review.",
+    time: "12:00 Trưa",
+    title: "Tổ chức phản hồi của khách hàng thành bản tổng hợp",
+    desc: "Noho thu thập phản hồi từ Slack, Gmail và các công cụ hỗ trợ, nhóm chúng theo chủ đề, liên kết với lộ trình sản phẩm và cung cấp bản tổng hợp hàng tuần để mọi người xem xét.",
     messages: [
-      { who: "user", text: "Pull customer feedback from Slack, email, and support from the last week. Group it into themes with counts, tie each to a roadmap item, and post the digest to my team channel." },
-      { who: "bot", text: "Done. I found 4 recurring themes across 213 mentions — onboarding friction is up 12% week over week and ties to two roadmap items. The digest draft is ready for your review." },
+      { who: "user", text: "Lấy phản hồi của khách hàng từ Slack, email và hỗ trợ trong tuần qua. Nhóm thành các chủ đề kèm số lượng, liên kết từng mục với lộ trình và đăng bản tổng hợp lên kênh nhóm của tôi." },
+      { who: "bot", text: "Xong. Tôi tìm thấy 4 chủ đề lặp lại qua 213 lượt đề cập — sự ma sát khi bắt đầu tăng 12% so với tuần trước và liên kết với hai mục trên lộ trình. Bản thảo tổng hợp đã sẵn sàng để bạn xem lại." },
     ],
-    result: ["213 mentions clustered into 4 themes", "Each theme tied to a roadmap item", "Digest drafted in Word for review"],
+    result: ["213 lượt đề cập được nhóm thành 4 chủ đề", "Mỗi chủ đề liên kết với một mục trên lộ trình", "Bản thảo tổng hợp trong Word để xem lại"],
     tools: [
       { name: "Slack", dot: "#827dbd" },
       { name: "Gmail", dot: "#d97757" },
@@ -63,17 +63,17 @@ const departments = [
   },
   {
     id: "sales",
-    label: "Sales",
-    time: "1:45 PM",
-    title: "Walk into every call prepared",
-    desc: "Noho reads the account history in your CRM, checks what changed since the last call, and hands you a one-pager before you dial in.",
+    label: "Kinh doanh",
+    time: "1:45 Chiều",
+    title: "Chuẩn bị kỹ càng cho mọi cuộc gọi",
+    desc: "Noho đọc lịch sử tài khoản trong CRM của bạn, kiểm tra những gì đã thay đổi kể từ cuộc gọi cuối cùng và giao cho bạn một trang tóm tắt trước khi gọi.",
     messages: [
-      { who: "user", text: "I’ve got a call with Meridian at 2 and I know nothing about it." },
-      { who: "bot", text: "There are three Meridians in the CRM — the health one has a meeting on your calendar today. Want the whole account history, or just what’s changed since the last call?" },
-      { who: "user", text: "That one. Enough that I don’t look unprepared." },
-      { who: "bot", text: "One-pager ready: last call outcome, three open tickets, and the renewal risk. It’s in your drafts." },
+      { who: "user", text: "Tôi có cuộc gọi với Meridian lúc 2 giờ và chưa biết gì về họ." },
+      { who: "bot", text: "Có ba khách hàng tên Meridian trong CRM — bên y tế có cuộc họp trên lịch của bạn hôm nay. Bạn muốn toàn bộ lịch sử tài khoản, hay chỉ những gì thay đổi từ cuộc gọi trước?" },
+      { who: "user", text: "Bên đó. Đủ để tôi trông không bị thiếu chuẩn bị." },
+      { who: "bot", text: "Đã sẵn sàng bản tóm tắt: kết quả cuộc gọi cuối, ba phiếu hỗ trợ đang mở và rủi ro gia hạn. Nó nằm trong phần bản nháp của bạn." },
     ],
-    result: ["Account history summarized since last call", "Renewal risk flagged with supporting notes", "One-pager saved to drafts"],
+    result: ["Đã tóm tắt lịch sử tài khoản từ cuộc gọi trước", "Đã đánh dấu rủi ro gia hạn kèm ghi chú hỗ trợ", "Đã lưu trang tóm tắt vào bản nháp"],
     tools: [
       { name: "Salesforce", dot: "#6a9bcc" },
       { name: "Gong", dot: "#827dbd" },
@@ -82,17 +82,17 @@ const departments = [
   },
   {
     id: "finance",
-    label: "Finance",
-    time: "4:00 PM",
-    title: "Update your H2 budget for the leadership check-in",
-    desc: "Keep your budget up to date. Work with Noho to roll H2 numbers forward with a new headcount plan, and it flags every changed cell with notes.",
+    label: "Tài chính",
+    time: "4:00 Chiều",
+    title: "Cập nhật ngân sách H2 cho buổi họp lãnh đạo",
+    desc: "Giữ ngân sách của bạn luôn cập nhật. Làm việc với Noho để chuyển tiếp số liệu H2 với kế hoạch nhân sự mới, và hệ thống sẽ đánh dấu mọi ô thay đổi kèm ghi chú.",
     messages: [
-      { who: "user", text: "Roll the H2 budget with the new headcount plan." },
-      { who: "bot", text: "There are two headcount plans in the folder — v3 is newer, but v2 still carries the contractor lines. Which is the plan of record?" },
-      { who: "user", text: "v3. Contractors moved to the ops budget." },
-      { who: "bot", text: "Rolled. 42 cells changed — every one is highlighted with a note explaining what moved and why." },
+      { who: "user", text: "Chuyển số ngân sách H2 với kế hoạch nhân sự mới." },
+      { who: "bot", text: "Có hai kế hoạch nhân sự trong thư mục — v3 mới hơn, nhưng v2 vẫn chứa các dòng nhà thầu. Đâu là kế hoạch chính thức?" },
+      { who: "user", text: "v3. Nhà thầu đã chuyển sang ngân sách vận hành." },
+      { who: "bot", text: "Đã cập nhật. 42 ô đã thay đổi — mỗi ô đều được đánh dấu kèm ghi chú giải thích những gì đã di chuyển và lý do." },
     ],
-    result: ["H2 budget rolled with v3 headcount plan", "42 changed cells highlighted with notes", "Summary sheet added for leadership"],
+    result: ["Đã cập nhật ngân sách H2 với kế hoạch nhân sự v3", "42 ô thay đổi được đánh dấu kèm ghi chú", "Đã thêm trang tóm tắt cho lãnh đạo"],
     tools: [
       { name: "Google Drive", dot: "#5e8a5e" },
       { name: "Microsoft Excel", dot: "#5e8a5e" },
@@ -100,15 +100,15 @@ const departments = [
   },
   {
     id: "hr",
-    label: "Human resources",
-    time: "10:00 AM",
-    title: "Turn the survey into an exec readout",
-    desc: "Noho turns the engagement survey export into an exec readout in the same shape as last wave, with the shifts that matter called out.",
+    label: "Nhân sự",
+    time: "10:00 Sáng",
+    title: "Biến khảo sát thành báo cáo điều hành",
+    desc: "Noho biến dữ liệu xuất khảo sát mức độ gắn kết thành báo cáo điều hành theo cùng định dạng như đợt trước, nêu bật các thay đổi quan trọng.",
     messages: [
-      { who: "user", text: "Turn the engagement survey export into the exec readout, same shape as last wave." },
-      { who: "bot", text: "Done — same structure as Q2. Participation is up 6 points; the biggest shift is career growth, which moved from neutral to positive in three teams." },
+      { who: "user", text: "Biến dữ liệu xuất khảo sát gắn kết thành báo cáo điều hành, cùng định dạng như đợt trước." },
+      { who: "bot", text: "Xong — cấu trúc giống như Q2. Tỷ lệ tham gia tăng 6 điểm; thay đổi lớn nhất là sự phát triển sự nghiệp, đã chuyển từ trung lập sang tích cực ở ba nhóm." },
     ],
-    result: ["Readout formatted to match last wave", "Participation and shifts highlighted", "Team-level breakdowns attached"],
+    result: ["Báo cáo định dạng khớp với đợt trước", "Đã làm nổi bật tỷ lệ tham gia và các thay đổi", "Đã đính kèm phân tích theo cấp nhóm"],
     tools: [
       { name: "Google Drive", dot: "#5e8a5e" },
       { name: "Microsoft PowerPoint", dot: "#c6613f" },
@@ -116,15 +116,15 @@ const departments = [
   },
   {
     id: "legal",
-    label: "Legal",
-    time: "3:00 PM",
-    title: "Check the MSA against your playbook",
-    desc: "Noho reads the counterparty’s redline against your playbook, marks up the document, and explains every change before you send it back.",
+    label: "Pháp lý",
+    time: "3:00 Chiều",
+    title: "Kiểm tra MSA đối chiếu với quy tắc của bạn",
+    desc: "Noho đọc bản chỉnh sửa của đối tác đối chiếu với quy tắc của bạn, đánh dấu tài liệu và giải thích mọi thay đổi trước khi bạn gửi lại.",
     messages: [
-      { who: "user", text: "The Northfield MSA came back. Check it against our playbook and mark it up." },
-      { who: "bot", text: "Reviewed. Three clauses deviate from the playbook — liability cap, indemnity scope, and payment terms. Each is marked with the playbook position and a suggested edit." },
+      { who: "user", text: "Thỏa thuận MSA của Northfield đã gửi lại. Hãy kiểm tra đối chiếu với quy tắc của chúng ta và đánh dấu lại." },
+      { who: "bot", text: "Đã xem xét. Ba điều khoản khác với quy tắc — giới hạn trách nhiệm pháp lý, phạm vi bồi thường và điều khoản thanh toán. Mỗi mục được đánh dấu với vị trí quy tắc và chỉnh sửa đề xuất." },
     ],
-    result: ["3 off-playbook clauses flagged", "Suggested edits tracked in the document", "Rationale cited for each change"],
+    result: ["Đã đánh dấu 3 điều khoản ngoài quy tắc", "Các chỉnh sửa đề xuất được theo dõi trong tài liệu", "Đã trích dẫn lý do cho mỗi thay đổi"],
     tools: [
       { name: "Google Drive", dot: "#5e8a5e" },
       { name: "Microsoft Word", dot: "#6a9bcc" },
@@ -132,15 +132,15 @@ const departments = [
   },
   {
     id: "product",
-    label: "Product",
-    time: "5:00 PM",
-    title: "Build the metrics dashboard",
-    desc: "Noho connects to your analytics data and builds a product metrics dashboard: DAU/WAU, weekly retention, funnel conversion, and feature adoption.",
+    label: "Sản phẩm",
+    time: "5:00 Chiều",
+    title: "Xây dựng bảng điều khiển chỉ số",
+    desc: "Noho kết nối với dữ liệu phân tích của bạn và xây dựng bảng điều khiển chỉ số sản phẩm: DAU/WAU, tỷ lệ giữ chân hàng tuần, chuyển đổi phễu và mức độ áp dụng tính năng.",
     messages: [
-      { who: "user", text: "Connect to my analytics data and build a product metrics dashboard: DAU/WAU, weekly retention, funnel conversion, and feature adoption. Explain any trends I should pay attention to this week." },
-      { who: "bot", text: "Dashboard is live. One trend to watch: weekly retention among new signups dipped 4% after the last release — the drop is concentrated in one onboarding step." },
+      { who: "user", text: "Kết nối với dữ liệu phân tích của tôi và xây dựng bảng điều khiển chỉ số sản phẩm: DAU/WAU, tỷ lệ giữ chân hàng tuần, chuyển đổi phễu và áp dụng tính năng. Giải thích mọi xu hướng tôi cần chú ý tuần này." },
+      { who: "bot", text: "Bảng điều khiển đã hoạt động. Một xu hướng cần chú ý: tỷ lệ giữ chân hàng tuần trong số người đăng ký mới giảm 4% sau bản phát hành cuối — mức giảm tập trung ở một bước giới thiệu." },
     ],
-    result: ["Dashboard built from live analytics", "Week-over-week trends annotated", "Retention dip traced to onboarding step"],
+    result: ["Bảng điều khiển được xây dựng từ dữ liệu trực tiếp", "Đã chú thích các xu hướng theo tuần", "Đã truy vết mức giảm giữ chân về bước giới thiệu"],
     tools: [
       { name: "Google BigQuery", dot: "#6a9bcc" },
       { name: "Google Sheets", dot: "#5e8a5e" },
@@ -149,91 +149,91 @@ const departments = [
 ];
 
 const features = [
-  { num: "01", title: "You don’t need the right words", desc: "Say what you need, like you’d tell a colleague. Noho works out the steps, flags when it needs your attention, and hands back the file." },
-  { num: "02", title: "You have control and the final say", desc: "In Word and Excel, changes show as tracked edits or highlighted cells so you review. Noho cites sources and asks before it acts, if you prefer." },
-  { num: "03", title: "You don’t need to start over", desc: "Noho keeps context, projects, and preferences, repeats a saved skill your way, and runs a scheduled task without being asked." },
-  { num: "04", title: "Get it done", desc: "From a first draft to a finished deliverable, Noho does the work end to end and hands back something you can use." },
-  { num: "05", title: "Access tools", desc: "Connect the apps you already use. Noho works across Gmail, Slack, Salesforce, and more to get context and act." },
-  { num: "06", title: "Make it yours", desc: "Set instructions once. Noho remembers your preferences, projects, and the way you like things done." },
+  { num: "01", title: "Bạn không cần từ ngữ hoàn hảo", desc: "Nói những gì bạn cần, giống như cách bạn nói với đồng nghiệp. Noho sẽ xử lý các bước, thông báo khi cần bạn chú ý và gửi lại tệp hoàn chỉnh." },
+  { num: "02", title: "Bạn có quyền kiểm soát và quyết định cuối cùng", desc: "Trong Word và Excel, các thay đổi hiển thị dưới dạng chỉnh sửa được theo dõi hoặc ô được đánh dấu để bạn xem lại. Noho trích dẫn nguồn và hỏi trước khi hành động nếu bạn muốn." },
+  { num: "03", title: "Bạn không cần phải bắt đầu lại từ đầu", desc: "Noho giữ ngữ cảnh, dự án và sở thích, lặp lại một kỹ năng đã lưu theo cách của bạn và chạy tác vụ theo lịch mà không cần nhắc." },
+  { num: "04", title: "Hoàn thành công việc", desc: "Từ bản nháp đầu tiên đến sản phẩm hoàn thiện, Noho thực hiện công việc từ đầu đến cuối và trả lại cho bạn thứ có thể sử dụng ngay." },
+  { num: "05", title: "Truy cập các công cụ", desc: "Kết nối các ứng dụng bạn đang sử dụng. Noho hoạt động trên Gmail, Slack, Salesforce và nhiều hơn thế để lấy ngữ cảnh và hành động." },
+  { num: "06", title: "Làm nó thành của riêng bạn", desc: "Đặt hướng dẫn một lần. Noho ghi nhớ sở thích, dự án và cách bạn muốn mọi việc được thực hiện." },
 ];
 
 const roles = [
   {
     name: "Marketing",
-    task: "Campaign readout",
+    task: "Báo cáo chiến dịch",
     img: "https://images.pexels.com/photos/8837261/pexels-photo-8837261.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "Marketing team reviewing campaign performance together",
+    alt: "Nhóm marketing cùng nhau xem xét hiệu suất chiến dịch",
     cards: [
-      { tag: "Campaign readout", color: "#ebc9b7", fg: "#8a4b2f" },
-      { tag: "Audience intelligence", color: "#cbcadb", fg: "#3d3f66" },
+      { tag: "Báo cáo chiến dịch", color: "#ebc9b7", fg: "#8a4b2f" },
+      { tag: "Thông tin khán giả", color: "#cbcadb", fg: "#3d3f66" },
     ],
   },
   {
-    name: "Sales",
-    task: "Call prep",
+    name: "Kinh doanh",
+    task: "Chuẩn bị cuộc gọi",
     img: "https://images.pexels.com/photos/7691691/pexels-photo-7691691.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "Sales professionals preparing for a client call",
+    alt: "Chuyên viên kinh doanh chuẩn bị cho cuộc gọi khách hàng",
     cards: [
-      { tag: "Call prep", color: "#bcd1ca", fg: "#2c5248" },
-      { tag: "CRM hygiene", color: "#ebc9b7", fg: "#8a4b2f" },
+      { tag: "Chuẩn bị cuộc gọi", color: "#bcd1ca", fg: "#2c5248" },
+      { tag: "Vệ sinh CRM", color: "#ebc9b7", fg: "#8a4b2f" },
     ],
   },
   {
-    name: "Finance",
-    task: "Month-end close",
+    name: "Tài chính",
+    task: "Đóng sổ cuối tháng",
     img: "https://images.pexels.com/photos/7793675/pexels-photo-7793675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "Finance professional analyzing charts and spreadsheets",
+    alt: "Chuyên gia tài chính phân tích biểu đồ và bảng tính",
     cards: [
-      { tag: "Month-end close", color: "#cbcadb", fg: "#3d3f66" },
-      { tag: "Budget reforecast", color: "#bcd1ca", fg: "#2c5248" },
+      { tag: "Đóng sổ cuối tháng", color: "#cbcadb", fg: "#3d3f66" },
+      { tag: "Dự báo lại ngân sách", color: "#bcd1ca", fg: "#2c5248" },
     ],
   },
   {
-    name: "Human resources",
-    task: "Survey readout",
+    name: "Nhân sự",
+    task: "Báo cáo khảo sát",
     img: "https://images.pexels.com/photos/936082/pexels-photo-936082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "HR professional working on engagement survey readout",
+    alt: "Chuyên viên nhân sự làm việc với báo cáo khảo sát mức độ gắn kết",
     cards: [
-      { tag: "Survey readout", color: "#ebc9b7", fg: "#8a4b2f" },
-      { tag: "Merit analysis", color: "#cbcadb", fg: "#3d3f66" },
+      { tag: "Báo cáo khảo sát", color: "#ebc9b7", fg: "#8a4b2f" },
+      { tag: "Phân tích đãi ngộ", color: "#cbcadb", fg: "#3d3f66" },
     ],
   },
   {
-    name: "Legal",
-    task: "Contract redline",
+    name: "Pháp lý",
+    task: "Soát xét hợp đồng",
     img: "https://images.pexels.com/photos/16282318/pexels-photo-16282318.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "Legal professional reviewing a contract",
+    alt: "Chuyên viên pháp lý xem xét hợp đồng",
     cards: [
-      { tag: "Contract redline", color: "#bcd1ca", fg: "#2c5248" },
-      { tag: "Deposition prep", color: "#ebc9b7", fg: "#8a4b2f" },
+      { tag: "Soát xét hợp đồng", color: "#bcd1ca", fg: "#2c5248" },
+      { tag: "Chuẩn bị lấy lời khai", color: "#ebc9b7", fg: "#8a4b2f" },
     ],
   },
   {
-    name: "Product",
-    task: "Metrics dashboard",
+    name: "Sản phẩm",
+    task: "Bảng điều khiển chỉ số",
     img: "https://images.pexels.com/photos/7793173/pexels-photo-7793173.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    alt: "Product manager reviewing product metrics",
+    alt: "Quản lý sản phẩm xem xét các chỉ số sản phẩm",
     cards: [
-      { tag: "Metrics dashboard", color: "#cbcadb", fg: "#3d3f66" },
-      { tag: "Feedback digest", color: "#bcd1ca", fg: "#2c5248" },
+      { tag: "Bảng điều khiển chỉ số", color: "#cbcadb", fg: "#3d3f66" },
+      { tag: "Tổng hợp phản hồi", color: "#bcd1ca", fg: "#2c5248" },
     ],
   },
 ];
 
 const stories = [
-  { quote: "“I gave Noho a call transcript, a couple of knowledge-based articles, and the first output was amazing. It genuinely felt like it was my voice. I felt that I was working with a strategic partner.”", name: "Sarah Caruthers", role: "Senior Customer Success Manager, HubSpot" },
-  { quote: "“Noho helps teams do work at a scale that was hard to justify before. The human role becomes validation, refinement, and decision-making. Not repetitive rework.”", name: "Joel Hron", role: "CTO, Thomson Reuters" },
-  { quote: "“Getting data as a product manager is a pain point. You don’t need to know how to write SQL. I can test my product ideas before I even get anyone else in the loop — it’s extremely empowering.”", name: "Lisa Crofoot", role: "Product Manager, NgocHoang" },
-  { quote: "“Noho gives us the ability to schedule and run tasks even when people are offline, taking busywork off their plates so they can focus on actually being marketers.”", name: "Chloe Tambe", role: "Director, AI Transformation, HubSpot" },
+  { quote: "“Tôi đã đưa cho Noho một bản ghi cuộc gọi, một vài bài viết cơ sở tri thức và kết quả đầu ra đầu tiên thật đáng kinh ngạc. Nó thực sự mang lại cảm giác giống như giọng nói của chính tôi. Tôi cảm thấy mình đang làm việc với một đối tác chiến lược.”", name: "Sarah Caruthers", role: "Quản lý Cấp cao Thành công Khách hàng, HubSpot" },
+  { quote: "“Noho giúp các nhóm thực hiện công việc ở quy mô mà trước đây khó có thể làm được. Vai trò của con người trở thành xác thực, tinh chỉnh và ra quyết định. Không phải làm lại lặp đi lặp lại.”", name: "Joel Hron", role: "CTO, Thomson Reuters" },
+  { quote: "“Nhận dữ liệu với tư cách là một quản lý sản phẩm là một điểm khó khăn. Bạn không cần phải biết cách viết SQL. Tôi có thể kiểm tra ý tưởng sản phẩm của mình trước khi đưa bất kỳ ai khác vào — điều này cực kỳ trao quyền.”", name: "Lisa Crofoot", role: "Quản lý Sản phẩm, NgocHoang" },
+  { quote: "“Noho cung cấp cho chúng ta khả năng lên lịch và chạy các tác vụ ngay cả khi mọi người ngoại tuyến, giảm bớt công việc bận rộn để họ có thể tập trung thực sự làm marketer.”", name: "Chloe Tambe", role: "Giám đốc Chuyển đổi AI, HubSpot" },
 ];
 
 const faqs = [
-  { q: "What is Noho?", a: "Noho is more than an AI assistant: it’s a helpful, intuitive, and powerful collaborator you can put to work on real tasks, not just questions. Point it to files and tools you want it to access, give it a goal or an outcome you want in plain language, and it gets to work. It can produce real files like documents, spreadsheets, and slides that you review, edit, and sign off on." },
-  { q: "What kind of work can I hand off?", a: "Noho can take on a wide range of work: routine work like updating metrics, consolidating feedback or data to surface what really needs your opinion, or large projects like audits. Other common use cases include first drafts and editing, creating briefs from meeting notes or account records, reconciling data from different sources into a spreadsheet or dashboard, and pulling information into slides and presentations." },
-  { q: "What apps does Noho work with?", a: "Noho connects with many tools, databases, and applications to do more relevant work through connectors — including Gmail, Google Calendar and Drive, Microsoft 365, Slack, and Salesforce. It also works directly in other apps like Slack and on the web through Noho in Chrome." },
-  { q: "Do I need the desktop app?", a: "No. Noho runs on web and mobile (iOS and Android). The desktop app is available for macOS and Windows and adds what web and mobile can’t reach: the folders and applications on your own computer. If that’s where your work lives, start there." },
-  { q: "Can I assign tasks from my phone?", a: "Yes. Start a task from your phone, and Noho keeps working in the cloud even when your laptop is closed. Check in, redirect, or review the result from anywhere. Available in Pro, Max, Ultra, and Team plans automatically; Enterprise plans can opt in." },
-  { q: "How much does Noho cost?", a: "Noho plans are available for personal, team, and enterprise use, and all offer varying usage and cost. Visit the pricing page to choose the plan that’s right for you." },
+  { q: "Noho là gì?", a: "Noho không chỉ là một trợ lý AI: đó là một cộng tác viên hữu ích, trực quan và mạnh mẽ mà bạn có thể giao phó các tác vụ thực tế, không chỉ là trả lời câu hỏi. Trỏ nó đến các tệp và công cụ bạn muốn nó truy cập, đưa ra mục tiêu hoặc kết quả bạn muốn bằng ngôn ngữ thông thường và nó sẽ bắt đầu làm việc. Nó có thể tạo ra các tệp thực tế như tài liệu, bảng tính và trang trình bày để bạn xem xét, chỉnh sửa và phê duyệt." },
+  { q: "Tôi có thể giao những loại công việc nào?", a: "Noho có thể đảm nhận nhiều loại công việc: công việc thường ngày như cập nhật chỉ số, tổng hợp phản hồi hoặc dữ liệu để nổi bật những gì thực sự cần ý kiến của bạn, hoặc các dự án lớn như kiểm toán. Các trường hợp sử dụng phổ biến khác bao gồm bản nháp và chỉnh sửa đầu tiên, tạo bản tóm tắt từ ghi chú cuộc họp hoặc hồ sơ tài khoản, hòa giải dữ liệu từ các nguồn khác nhau thành bảng tính hoặc bảng điều khiển, và đưa thông tin vào các trang trình bày và thuyết trình." },
+  { q: "Noho hoạt động với các ứng dụng nào?", a: "Noho kết nối với nhiều công cụ, cơ sở dữ liệu và ứng dụng để thực hiện công việc phù hợp hơn thông qua các trình kết nối — bao gồm Gmail, Google Calendar và Drive, Microsoft 365, Slack và Salesforce. Nó cũng hoạt động trực tiếp trong các ứng dụng khác như Slack và trên web thông qua Noho trong Chrome." },
+  { q: "Tôi có cần ứng dụng máy tính để bàn không?", a: "Không. Noho chạy trên web và di động (iOS và Android). Ứng dụng máy tính để bàn có sẵn cho macOS và Windows, bổ sung những gì web và di động không thể tiếp cận: các thư mục và ứng dụng trên máy tính của chính bạn. Nếu đó là nơi công việc của bạn diễn ra, hãy bắt đầu từ đó." },
+  { q: "Tôi có thể giao nhiệm vụ từ điện thoại của mình không?", a: "Có. Bắt đầu một tác vụ từ điện thoại của bạn và Noho tiếp tục làm việc trên đám mây ngay cả khi máy tính xách tay của bạn đã đóng. Kiểm tra, chuyển hướng hoặc xem lại kết quả từ bất cứ đâu. Có sẵn tự động trong các gói Pro, Max, Ultra và Team; gói Doanh nghiệp (Enterprise) có thể chọn tham gia." },
+  { q: "Noho có giá bao nhiêu?", a: "Các gói Noho có sẵn cho cá nhân, nhóm và doanh nghiệp, và tất cả đều cung cấp mức sử dụng và chi phí khác nhau. Truy cập trang giá để chọn gói phù hợp với bạn." },
 ];
 
 const footerCols = [
@@ -241,16 +241,16 @@ const footerCols = [
     title: "Sản phẩm",
     links: [
       "Noho",
-      "tải xuống",
-      "Noho Security",
+      "Tải xuống",
+      "Bảo mật Noho",
       "Giá cả",
       "Đăng nhập",
     ],
   },
   {
-    title: "Capabilities",
+    title: "Tính năng",
     links: [
-      "kỹ năng",
+      "Kỹ năng",
       "Plugin",
       "Artifacts",
       "Model Context Protocol",
@@ -265,7 +265,7 @@ const footerCols = [
     ],
   },
   {
-    title: "Models",
+    title: "Mô hình",
     links: [
       "Atlas",
       "Forge",
@@ -274,11 +274,11 @@ const footerCols = [
   },
   {
     title: "Tài nguyên",
-    links: ["Docs", "API platform"],
+    links: ["Tài liệu", "Nền tảng API"],
   },
   {
-    title: "Company",
-    links: ["Careers", "News", "Trust center"],
+    title: "Công ty",
+    links: ["Tuyển dụng", "Tin tức", "Trung tâm tin cậy"],
   },
   {
     title: "Chính sách • Điều khoản",
