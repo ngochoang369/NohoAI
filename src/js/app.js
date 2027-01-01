@@ -238,30 +238,30 @@ const faqs = [
 
 const footerCols = [
   {
-    title: "Products",
+    title: "Sản phẩm",
     links: [
       "Noho",
-      "Download",
+      "tải xuống",
       "Noho Security",
-      "Pricing",
-      "Login",
+      "Giá cả",
+      "Đăng nhập",
     ],
   },
   {
     title: "Capabilities",
     links: [
-      "Skills",
+      "kỹ năng",
       "Plugin",
       "Artifacts",
       "Model Context Protocol",
     ],
   },
   {
-    title: "Extensions",
+    title: "Tiện ích",
     links: [
-      "Noho in Chrome",
-      "Noho for Excel",
-      "Noho for Workspace",
+      "Noho cho Chrome",
+      "Noho cho Excel",
+      "Noho cho Workspace",
     ],
   },
   {
@@ -273,15 +273,15 @@ const footerCols = [
       "Spark"],
   },
   {
-    title: "Resources",
-    links: ["Docs", "API platform", "Pricing"],
+    title: "Tài nguyên",
+    links: ["Docs", "API platform"],
   },
   {
     title: "Company",
     links: ["Careers", "News", "Trust center"],
   },
   {
-    title: "Terms · Privacy",
+    title: "Chính sách • Điều khoản",
     links: [],
   },
 ];
